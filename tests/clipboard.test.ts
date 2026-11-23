@@ -9,9 +9,7 @@ afterEach(() => {
 
 describe('copyText', () => {
   it('优先使用 Clipboard API', async () => {
-    const writeText = vi
-      .spyOn(navigator.clipboard, 'writeText')
-      .mockResolvedValue(undefined);
+    const writeText = vi.spyOn(navigator.clipboard, 'writeText').mockResolvedValue(undefined);
     await expect(copyText('hello')).resolves.toBe(true);
     expect(writeText).toHaveBeenCalledWith('hello');
   });

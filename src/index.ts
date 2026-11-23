@@ -21,7 +21,11 @@ const fallbackCopy = (text: string): boolean => {
  * @returns 写入成功返回 `true`。
  */
 export const copyText = async (text: string): Promise<boolean> => {
-  if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText && window.isSecureContext) {
+  if (
+    typeof navigator !== 'undefined' &&
+    navigator.clipboard?.writeText &&
+    window.isSecureContext
+  ) {
     try {
       await navigator.clipboard.writeText(text);
       return true;
