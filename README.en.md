@@ -1,5 +1,7 @@
 # @uilo/kit-clipboard
 
+[简体中文](https://github.com/UiloOrg/kit-clipboard/blob/main/README.md) | English
+
 Copy and read the system clipboard: prefers the async Clipboard API and falls back to a temporary textarea.
 
 ## Install

@@ -1,5 +1,7 @@
 # @uilo/kit-clipboard
 
+简体中文 | [English](https://github.com/UiloOrg/kit-clipboard/blob/main/README.en.md)
+
 复制与读取系统剪贴板：优先使用异步 Clipboard API，不可用时回退到临时 textarea。
 
 ## 安装
