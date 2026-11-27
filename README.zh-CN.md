@@ -4,6 +4,8 @@
 
 复制与读取系统剪贴板：优先使用异步 Clipboard API，不可用时回退到临时 textarea。
 
+- 文档：[uilo.dev/zh-CN/components/kit-clipboard](https://uilo.dev/zh-CN/components/kit-clipboard)
+
 ## 安装
 
 ```bash

@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-clipboard/blob/main/READ
 
 Copy and read the system clipboard: prefers the async Clipboard API and falls back to a temporary textarea.
 
+- Documentation: [uilo.dev/components/kit-clipboard](https://uilo.dev/components/kit-clipboard)
+
 ## Install
 
 ```bash
