@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { UButton } from '@uilo/kit-button';
+import { UInput } from '@uilo/kit-input';
 import { ref } from 'vue';
 
 import { copyText, readText } from '@uilo/kit-clipboard';
@@ -32,16 +34,10 @@ const paste = async () => {
 
 <template>
   <div class="clipboard-demo">
-    <input v-model="input" class="clipboard-demo__input" aria-label="Text to copy" />
+    <UInput v-model="input" class="clipboard-demo__input" aria-label="Text to copy" />
     <div class="clipboard-demo__actions">
-      <button type="button" class="clipboard-demo__button" @click="copy">Copy</button>
-      <button
-        type="button"
-        class="clipboard-demo__button clipboard-demo__button--ghost"
-        @click="paste"
-      >
-        Read clipboard
-      </button>
+      <UButton @click="copy">Copy</UButton>
+      <UButton variant="secondary" @click="paste">Read clipboard</UButton>
     </div>
     <p v-if="error" class="clipboard-demo__error">{{ error }}</p>
     <p v-else-if="message" class="clipboard-demo__message">{{ message }}</p>
@@ -56,35 +52,13 @@ const paste = async () => {
 }
 
 .clipboard-demo__input {
-  width: min(320px, 100%);
-  padding: var(--uilo-space-2) var(--uilo-space-3);
-  border: 1px solid var(--uilo-color-border-subtle);
-  border-radius: var(--uilo-radius-md);
-  background: var(--uilo-color-bg-surface);
-  color: var(--uilo-color-text-primary);
-  font-size: var(--uilo-font-size-14);
+  max-width: 320px;
 }
 
 .clipboard-demo__actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--uilo-space-3);
-}
-
-.clipboard-demo__button {
-  padding: var(--uilo-space-2) var(--uilo-space-4);
-  border: 1px solid transparent;
-  border-radius: var(--uilo-radius-md);
-  background: var(--uilo-color-brand-600);
-  color: var(--uilo-color-text-inverse);
-  font-size: var(--uilo-font-size-13);
-  cursor: pointer;
-}
-
-.clipboard-demo__button--ghost {
-  border-color: var(--uilo-color-border-subtle);
-  background: transparent;
-  color: var(--uilo-color-text-primary);
 }
 
 .clipboard-demo__message,
