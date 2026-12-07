@@ -74,7 +74,7 @@ const paste = async () => {
 }
 
 .clipboard-demo__input {
-  max-width: 320px;
+  max-width: min(100%, 320px);
 }
 
 .clipboard-demo__actions {
