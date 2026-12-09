@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # Clipboard @uilo/kit-clipboard
 
 English | [简体中文](https://github.com/UiloOrg/kit-clipboard/blob/main/README.zh-CN.md)
@@ -74,7 +81,7 @@ const paste = async () => {
 }
 
 .clipboard-demo__input {
-  max-width: min(100%, 320px);
+  max-width: min(100%, var(--uilo-size-320));
 }
 
 .clipboard-demo__actions {

@@ -1,0 +1,5 @@
+{
+  "meta.title": "Clipboard",
+  "meta.description": "Copy and read the system clipboard: prefers the async Clipboard API and falls back to a temporary textarea.",
+  "examples.BasicDemo": "Basic usage"
+}

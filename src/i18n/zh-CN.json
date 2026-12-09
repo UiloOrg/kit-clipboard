@@ -1,0 +1,5 @@
+{
+  "meta.title": "剪贴板",
+  "meta.description": "复制与读取系统剪贴板：优先使用异步 Clipboard API，不可用时回退到临时 textarea。",
+  "examples.BasicDemo": "基础用法"
+}
