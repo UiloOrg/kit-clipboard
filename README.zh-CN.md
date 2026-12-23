@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-clipboard/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 复制与读取系统剪贴板：优先使用异步 Clipboard API，不可用时回退到临时 textarea。
 
 - 分类：函数

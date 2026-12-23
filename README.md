@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-clipboard/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Copy and read the system clipboard: prefers the async Clipboard API and falls back to a temporary textarea.
 
 - Category: Functions
