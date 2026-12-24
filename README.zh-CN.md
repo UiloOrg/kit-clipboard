@@ -12,7 +12,6 @@
 复制与读取系统剪贴板：优先使用异步 Clipboard API，不可用时回退到临时 textarea。
 
 - 分类：函数
-- 起始版本：0.1.3
 - 仓库：[UiloOrg/kit-clipboard](https://github.com/UiloOrg/kit-clipboard)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-clipboard](https://uiloorg.github.io/kit/zh-CN/components/kit-clipboard)
 

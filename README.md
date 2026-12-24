@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-clipboard/blob/main/READ
 Copy and read the system clipboard: prefers the async Clipboard API and falls back to a temporary textarea.
 
 - Category: Functions
-- Since: 0.1.3
 - Repository: [UiloOrg/kit-clipboard](https://github.com/UiloOrg/kit-clipboard)
 - Documentation: [uiloorg.github.io/kit/components/kit-clipboard](https://uiloorg.github.io/kit/components/kit-clipboard)
 
