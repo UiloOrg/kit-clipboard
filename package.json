@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-clipboard",
   "version": "1.0.0",
-  "description": "Uilo 浏览器剪贴板工具",
+  "description": "Uilo browser clipboard utilities",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
